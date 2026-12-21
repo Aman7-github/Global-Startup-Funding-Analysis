@@ -8,6 +8,43 @@ A venture capital partner (a simulated client) wants to know where capital is co
 
 **Dataset at a glance:** 25,000 startups, 10 domains, 10 countries, $1.49T total funding.
 
+## Purpose of the dashboard
+
+I built this dashboard to turn a raw dataset of 25,000 startups into answers a non-technical investor can act on. The scenario is a practice project: a venture capital partner (a simulated client) holds a large portfolio of startups, with layoffs recorded across 2024 and 2025, and needs to decide where to add, hold or cut funding.
+
+### The business problem
+
+A spreadsheet of 25,000 rows cannot tell an investor where the money is concentrated, which companies are running out of cash, or where layoffs are highest. The dashboard puts those answers on one page.
+
+### Questions it answers
+
+| Question | Chart on the dashboard |
+|---|---|
+| How big is the portfolio and how healthy is it? | KPI cards (funding, companies, valuation, layoff rate, runway) |
+| Where is our capital concentrated? | Funding by domain, top 10 countries by funding |
+| Who might run out of cash? | Average runway and at-risk share by country |
+| Where are the layoffs? | Layoff rate by domain and country |
+| Which startup cohorts raised the most? | Funding by founding year |
+| How mature is the portfolio? | Funding stage mix |
+| Does AI adoption matter? | AI adoption level |
+
+### What decisions it supports
+
+- Which domains and countries already hold enough capital, and which are worth a closer look
+- Which segments show warning signs (for example, the Web3/Crypto layoff rate)
+- Which numbers need checking before they go to a client
+
+### Why the presentation exists
+
+A dashboard shows what the numbers are. The deck in this repository explains why each chart was built, what it shows, and what to do next, one chart per slide, so the reasoning is visible and not only the visuals.
+
+### What I wanted to demonstrate
+
+- Cleaning and checking data before analysing it (every number was reconciled between two methods)
+- Turning business questions into KPIs, SQL queries and charts
+- Being honest about data limits: some figures are modeled, and the dashboard includes closed companies
+- Presenting findings and recommendations in plain English for a non-technical reader
+
 ## What is in this repository
 
 | File | Description |
