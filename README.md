@@ -1,4 +1,4 @@
-# Global Startup FundingAnalysis
+# Global Startup Funding Analysis (2012 - 2025)
 
 A chart-by-chart analysis of a 25,000-startup funding portfolio, presented as a client-ready PowerPoint deck. It explains why each chart was built, what the data shows, and where to focus next.
 
