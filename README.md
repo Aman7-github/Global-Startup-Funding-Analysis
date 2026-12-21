@@ -35,7 +35,7 @@ A venture capital partner (a simulated client) wants to know where capital is co
 
 - **Concentration:** Generative AI holds **38.1%** of all funding ($568B) with about 20% of companies. The USA holds **46.4%** of funding.
 - **Web3/Crypto layoffs:** the dashboard shows a **52.43%** layoff rate, more than 3x any other domain. A SQL check showed it is domain-wide, not a few large companies: the typical Web3 company cut **56.8%** of staff, and **73.2%** of Web3 companies cut over half their staff, against **6.1%** elsewhere.
-- **Cash risk:** about **30%** of companies with a runway have under 6 months left (7,051 of 23,825), and the share is similar in every country.
+- - **Cash risk:** about **30%** of companies with a runway have under 6 months left (7,051 of 23,825), and the share is similar in every country. The base is 23,825, not 25,000, because 1,175 bootstrapped (self-funded) companies have no runway value.
 - **Vintage effect:** **59.1%** of funding went to companies founded in 2018-2021, peaking with the 2020 cohort ($285B).
 - **Maturity:** **60.1%** of companies are Seed or Series A; late-stage companies carry most of the size.
 
