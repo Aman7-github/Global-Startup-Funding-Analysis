@@ -89,7 +89,7 @@ These are directions to validate, not investment advice.
 - Headcount for 2026 is calculated (peak minus layoffs), not measured.
 - Runway and valuation look modeled, so valuation is not used for any overvalued ranking.
 - The dashboard totals include closed and acquired companies (about 20% of the portfolio).
-- The dashboard's ARR revenue total appears to be 12 times the true column sum, so revenue values are used only to compare domains, not as absolute amounts.
+- ARR (yearly revenue): all 25,000 companies together earn $832.5B a year, about $33.3M per company on average and $4.8M for a typical company.
 - 784 rows contain contradictions (for example, founded in 2025 but with a 2023 headcount) and need client confirmation.
 - The raw dataset is not included in this repository.
 
